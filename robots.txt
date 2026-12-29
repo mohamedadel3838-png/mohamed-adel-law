@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamedadel3838-png.github.io/mohamed-adel-law/sitemap.xml
