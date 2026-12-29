@@ -6,15 +6,17 @@ const OFFICE_CONFIG = {
   lawyerName: "الأستاذ محمد عادل",
   barDegree: "محامٍ بالاستئناف",
   whatsappNumber: "201097682800",
-  displayPhone: "0109 768 2800",
+  displayPhone: "+20 109 768 2800",
+  localPhone: "0109 768 2800",
   telUrl: "tel:+201097682800",
   experienceYears: "+15",
-  address: "التجمع الأول، القاهرة الجديدة",
-  workingHours: "السبت – الخميس | صباحاً ومساءً بموعد مسبق",
-  facebookUrl: "https://www.facebook.com/",
+  address: "التجمع الأول، القاهرة الجديدة — خدمة عملاء مصر والإمارات والخليج",
+  workingHours: "السبت – الخميس | صباحاً ومساءً بموعد مسبق (توقيت القاهرة والإمارات)",
+  // ضع الرابط المباشر لصفحة فيسبوك هنا عند توفره لتفعيل الروابط القابلة للضغط تلقائياً
+  facebookUrl: "",
   followersCount: "+1,600",
   defaultWhatsappMessage:
-    "السلام عليكم، أرغب في حجز استشارة قانونية لدى مكتب الأستاذ محمد عادل المحامي (التجمع الأول)."
+    "السلام عليكم، أرغب في حجز استشارة قانونية لدى مكتب الأستاذ محمد عادل المحامي بالاستئناف."
 };
 
 /* محتوى المقالات القانونية (جاهزة للنشر أيضاً كبوستات على فيسبوك!) */
@@ -23,7 +25,7 @@ const ARTICLES = {
     tag: "عقود ومعاملات",
     title: "5 بنود حاسمة يجب مراجعتها قبل توقيع أي عقد بيع أو شراكة",
     shareSummary:
-      "قبل توقيع أي عقد بيع أو شراكة، تأكد من مراجعة هذه البنود الخمسة: بيانات الأطراف وصفتهم، موضوع العقد، آلية السداد والضمانات، الشرط الجزائي، وطريقة فض النزاعات.\n\nللمراجعة القانونية قبل التوقيع تواصل مع مكتب الأستاذ محمد عادل المحامي.",
+      "قبل توقيع أي عقد بيع أو شراكة، تأكد من مراجعة هذه البنود الخمسة: بيانات الأطراف وصفتهم، موضوع العقد، آلية السداد والضمانات، الشرط الجزائي، وطريقة فض النزاعات.\n\nمكتب الأستاذ محمد عادل المحامي بالاستئناف (مصر · الإمارات · الخليج): +201097682800\nhttps://mohamedadel3838-png.github.io/mohamed-adel-law/",
     html: `
       <p>أغلب النزاعات القضائية المكلفة تبدأ من عقد جرى توقيعه بسرعة وبحسن نية دون مراجعة قانونية. فالعقد ليس مجرد ورقة إجرائية، بل هو القانون الذي يحكم العلاقة بين الطرفين.</p>
       <h3>1. تحديد صفة الأطراف ومحل العقد بدقة</h3>
@@ -42,7 +44,7 @@ const ARTICLES = {
     tag: "إجراءات قضائية",
     title: "الفرق العملي بين القضايا المدنية والجنائية وأول خطوة صحيحة",
     shareSummary:
-      "هل نزاعك يُصنف كقضية مدنية أم جنائية؟ معرفة التكييف القانوني الصحيح من أول يوم توفر عليك وقتاً ومخاطر كبيرة.\n\nمكتب الأستاذ محمد عادل المحامي — جنائي · مدني · شركات.",
+      "هل نزاعك يُصنف كقضية مدنية أم جنائية؟ معرفة التكييف القانوني الصحيح من أول يوم توفر عليك وقتاً ومخاطر كبيرة.\n\nمكتب الأستاذ محمد عادل المحامي بالاستئناف — جنائي · مدني · شركات | +201097682800\nhttps://mohamedadel3838-png.github.io/mohamed-adel-law/",
     html: `
       <p>عند التعرض لمشكلة قانونية، أول سؤال يواجه صاحب الحق هو: هل أحرر محضراً أم أرفع دعوى مدنية؟ التكييف القانوني الصحيح يحدد مسار القضية بالكامل.</p>
       <h3>القضايا الجنائية</h3>
@@ -61,7 +63,7 @@ const ARTICLES = {
     tag: "شركات وأعمال",
     title: "كيف تؤسس شركتك على أساس قانوني يحمي حصتك من الخلافات؟",
     shareSummary:
-      "نجاح أي شركة لا يعتمد على الفكرة والمبيعات فقط، بل على أساس قانوني سليم يحمي الشركاء والمستثمرين عند التوسع أو الخلاف.\n\nمكتب الأستاذ محمد عادل المحامي لتأسيس وشؤون الشركات.",
+      "نجاح أي شركة لا يعتمد على الفكرة والمبيعات فقط، بل على أساس قانوني سليم يحمي الشركاء والمستثمرين في مصر والخليج.\n\nمكتب الأستاذ محمد عادل المحامي بالاستئناف: +201097682800\nhttps://mohamedadel3838-png.github.io/mohamed-adel-law/",
     html: `
       <p>تبدأ كثير من المشاريع بحماس وثقة عالية بين الشركاء، ثم تتوقف لاحقاً بسبب غياب تنظيم قانوني واضح للإدارة والأرباح والتخارج.</p>
       <h3>1. اختيار الشكل القانوني الأنسب</h3>
@@ -118,15 +120,32 @@ function initConfigBindings() {
 
   document.querySelectorAll("[data-phone-link]").forEach((link) => {
     link.href = OFFICE_CONFIG.telUrl;
-    link.textContent = OFFICE_CONFIG.displayPhone;
   });
 
-  ["about-fb-link", "booking-fb-link", "footer-fb-link"].forEach((id) => {
-    const el = document.getElementById(id);
-    if (el && OFFICE_CONFIG.facebookUrl) {
-      el.href = OFFICE_CONFIG.facebookUrl;
-    }
-  });
+  // تفعيل روابط فيسبوك فقط عند إدخال رابط الصفحة الرسمي الفعلي
+  const cleanFb = (OFFICE_CONFIG.facebookUrl || "").trim();
+  const hasRealFb =
+    cleanFb.startsWith("https://") &&
+    cleanFb !== "https://www.facebook.com/" &&
+    cleanFb !== "https://facebook.com/";
+
+  if (hasRealFb) {
+    document.querySelectorAll("[data-fb-slot]").forEach((el) => {
+      if (el.tagName === "A") {
+        el.href = cleanFb;
+        el.target = "_blank";
+        el.rel = "noopener noreferrer";
+      } else {
+        const a = document.createElement("a");
+        a.href = cleanFb;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = el.className;
+        a.innerHTML = el.innerHTML;
+        el.replaceWith(a);
+      }
+    });
+  }
 
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
@@ -178,7 +197,7 @@ function initScrollReveal() {
         }
       });
     },
-    { threshold: 0.12, rootMargin: "0px 0px -24px 0px" }
+    { threshold: 0.1, rootMargin: "0px 0px -20px 0px" }
   );
 
   items.forEach((el) => observer.observe(el));
@@ -206,17 +225,22 @@ function initServiceFilters() {
     });
   });
 
-  // Pre-select service inside booking form and smoothly scroll down
+  // تحديد التخصص أو دولة الخليج تلقائياً داخل نموذج الحجز
   document.querySelectorAll("[data-select-service]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const serviceName = btn.getAttribute("data-select-service");
+      const presetCountry = btn.getAttribute("data-select-country");
       const select = document.getElementById("case-type");
+      const countrySelect = document.getElementById("client-country");
       const bookingSection = document.getElementById("booking");
       const form = document.getElementById("consultation-form");
       const result = document.getElementById("consult-result");
 
       if (select && serviceName) {
         select.value = serviceName;
+      }
+      if (countrySelect && presetCountry) {
+        countrySelect.value = presetCountry;
       }
       if (form && result) {
         form.hidden = false;
@@ -235,17 +259,19 @@ function initServiceFilters() {
 function formatConsultationMessage() {
   const name = document.getElementById("client-name").value.trim();
   const phone = document.getElementById("client-phone").value.trim();
+  const country = document.getElementById("client-country")?.value || "مصر";
   const service = document.getElementById("case-type").value;
   const role = document.getElementById("client-role").value;
   const method =
-    document.querySelector('input[name="method"]:checked')?.value || "مقابلة في المكتب";
+    document.querySelector('input[name="method"]:checked')?.value || "استشارة عبر واتساب / فيديو";
   const summary = document.getElementById("case-summary").value.trim();
 
   const lines = [
-    `السلام عليكم، أرغب في حجز استشارة قانونية لدى ${OFFICE_CONFIG.lawyerName}.`,
+    `السلام عليكم، أرغب في حجز استشارة قانونية لدى ${OFFICE_CONFIG.lawyerName} (${OFFICE_CONFIG.barDegree}).`,
     "",
     `الاسم: ${name}`,
-    `رقم التواصل: ${phone}`,
+    `رقم التواصل / واتساب: ${phone}`,
+    `الدولة / الإقامة: ${country}`,
     `الصفة: ${role}`,
     `نوع القضية / الخدمة: ${service}`,
     `طريقة الاستشارة المفضلة: ${method}`
@@ -309,7 +335,7 @@ function initConsultationForm() {
     }
     const cleanPhone = data.phone.replace(/[^\d+]/g, "");
     if (cleanPhone.length < 8) {
-      errorEl.textContent = "يرجى إدخال رقم هاتف أو واتساب صحيح.";
+      errorEl.textContent = "يرجى إدخال رقم هاتف أو واتساب صحيح مع رمز الدولة إن كنت خارج مصر.";
       errorEl.hidden = false;
       return null;
     }
@@ -334,7 +360,7 @@ function initConsultationForm() {
     const data = validate();
     if (!data) return;
     lastMessage = data.message;
-    copyText(lastMessage, "تم نسخ نص الطلب — يمكنك لصقه في رسالة فيسبوك.");
+    copyText(lastMessage, "تم نسخ نص الطلب — يمكنك إرساله عبر ماسنجر أو واتساب.");
   });
 
   resultCopyBtn?.addEventListener("click", () => {
@@ -400,7 +426,7 @@ function initArticleModal() {
     if (article) {
       copyText(
         article.shareSummary,
-        "تم نسخ ملخص المقال — جاهز للنشر على صفحة فيسبوك!"
+        "تم نسخ ملخص المقال مع رابط الموقع — جاهز للنشر على فيسبوك!"
       );
     }
   });

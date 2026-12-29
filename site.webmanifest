@@ -1,0 +1,19 @@
+{
+  "name": "مكتب الأستاذ محمد عادل المحامي بالاستئناف",
+  "short_name": "أ/ محمد عادل المحامي",
+  "description": "استشارات قانونية وأعمال المحاماة في مصر والإمارات ودول الخليج — خبرة تتجاوز 15 عاماً",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/mohamed-adel-law/",
+  "scope": "/mohamed-adel-law/",
+  "display": "standalone",
+  "background_color": "#101319",
+  "theme_color": "#101319",
+  "icons": [
+    {
+      "src": "assets/lawyer-portrait.jpg",
+      "sizes": "768x768",
+      "type": "image/jpeg"
+    }
+  ]
+}
